@@ -1,6 +1,6 @@
 # Installing Docker on Ubuntu
 
-###Step 1: Update System Packages
+### Step 1: Update System Packages
 
 sudo apt update && sudo apt upgrade -y   
 
