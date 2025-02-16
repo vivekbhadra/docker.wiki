@@ -229,5 +229,9 @@ vivekb@vivekb-ThinkBook-16-G6-IRL:~$
 ```
 #### Remove the docker image 
 ```
-sudo docker rmi hello-world
+sudo docker rmi hello-world 
+Untagged: hello-world:latest
+Untagged: hello-world@sha256:e0b569a5163a5e6be84e210a2587e7d447e08f87a0e90798363fa44a0464a1e8
+Deleted: sha256:74cc54e27dc41bb10dc4b2226072d469509f2f22f1a3ce74f4a59661a1d44602
+Deleted: sha256:63a41026379f4391a306242eb0b9f26dc3550d863b7fdbb97d899f6eb89efe72
 ```
