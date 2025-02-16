@@ -1,18 +1,3 @@
-Table of Contents
-
-    [Installing Docker on Ubuntu](https://github.com/vivekbhadra/docker/wiki/Working-with-Docker-in-Ubuntu/_edit#installing-docker-on-ubuntu)
-        [Step 1: Update System Packages](https://github.com/vivekbhadra/docker/wiki/Working-with-Docker-in-Ubuntu/_edit#step-1-update-system-packages)
-        [Step 2: Install Required Dependencies](https://github.com/vivekbhadra/docker/wiki/Working-with-Docker-in-Ubuntu/_edit#step-2-install-required-dependencies)
-        [Step 3: Add Docker’s Official GPG Key](https://github.com/vivekbhadra/docker/wiki/Working-with-Docker-in-Ubuntu/_edit#step-3-add-dockers-official-gpg-key)
-        [Step 4: Add Docker Repository](https://github.com/vivekbhadra/docker/wiki/Working-with-Docker-in-Ubuntu/_edit#step-4-add-docker-repository)
-        [Step 5: Install Docker Engine](https://github.com/vivekbhadra/docker/wiki/Working-with-Docker-in-Ubuntu/_edit#step-5-install-docker-engine)
-        [Step 6: Verify Docker Installation](https://github.com/vivekbhadra/docker/wiki/Working-with-Docker-in-Ubuntu/_edit#step-6-verify-docker-installation)
-        [Step 7: Run a Test Container](https://github.com/vivekbhadra/docker/wiki/Working-with-Docker-in-Ubuntu/_edit#step-7-run-a-test-container)
-    [Docker Image](https://github.com/vivekbhadra/docker/wiki/Working-with-Docker-in-Ubuntu/_edit#docker-image)
-        [What is a Docker Image?](https://github.com/vivekbhadra/docker/wiki/Working-with-Docker-in-Ubuntu/_edit#what-is-a-docker-image)
-        [Docker Image Commands](https://github.com/vivekbhadra/docker/wiki/Working-with-Docker-in-Ubuntu/_edit#docker-image-commands)
-        [Why It Matters?](https://github.com/vivekbhadra/docker/wiki/Working-with-Docker-in-Ubuntu/_edit#why-it-matters)
-
 # Installing Docker on Ubuntu
 
 ### Step 1: Update System Packages
