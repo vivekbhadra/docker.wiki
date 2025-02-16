@@ -176,7 +176,7 @@ hello-world   latest    74cc54e27dc4   3 weeks ago   10.1kB
 ```
 sudo docker inspect hello-world 
 ```
-[Docker Commands](https://github.com/vivekbhadra/Indra/blob/main/docker_commands_log.txt  )
+[Docker Command Log](https://github.com/vivekbhadra/Indra/blob/main/docker_commands_log.txt  )
 
 #### Remove the local docker image 
 ```
