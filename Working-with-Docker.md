@@ -71,3 +71,59 @@ Press q.
 ### Step 8: Run a Test Container
 
 sudo docker run hello-world   
+```
+vivekb@vivekb-ThinkBook-16-G6-IRL:~$ sudo docker run hello-world   
+Unable to find image 'hello-world:latest' locally
+latest: Pulling from library/hello-world
+e6590344b1a5: Pull complete 
+Digest: sha256:e0b569a5163a5e6be84e210a2587e7d447e08f87a0e90798363fa44a0464a1e8
+Status: Downloaded newer image for hello-world:latest
+
+Hello from Docker!
+This message shows that your installation appears to be working correctly.
+
+To generate this message, Docker took the following steps:
+ 1. The Docker client contacted the Docker daemon.
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.
+    (amd64)
+ 3. The Docker daemon created a new container from that image which runs the
+    executable that produces the output you are currently reading.
+ 4. The Docker daemon streamed that output to the Docker client, which sent it
+    to your terminal.
+
+To try something more ambitious, you can run an Ubuntu container with:
+ $ docker run -it ubuntu bash
+
+Share images, automate workflows, and more with a free Docker ID:
+ https://hub.docker.com/
+
+For more examples and ideas, visit:
+ https://docs.docker.com/get-started/
+```
+This command runs the "hello-world" container to verify that Docker is installed and working correctly.   
+#### Docker Searches for the Image Locally
+```
+Unable to find image 'hello-world:latest' locally
+```
+Docker first checks whether the hello-world image is available locally.  
+Since it does not exist locally, Docker proceeds to pull it from Docker Hub.  
+
+#### Pulling the Image from Docker Hub
+```
+latest: Pulling from library/hello-world
+e6590344b1a5: Pull complete 
+Digest: sha256:e0b569a5163a5e6be84e210a2587e7d447e08f87a0e90798363fa44a0464a1e8
+Status: Downloaded newer image for hello-world:latest
+```
+* Docker pulls the "hello-world" image from the Docker Hub registry.  
+* The image is identified by a unique SHA256 digest.  
+* The pull is successful, and the image is now stored locally.  
+
+#### Running the Container
+```
+Hello from Docker!
+This message shows that your installation appears to be working correctly.
+```
+* Docker creates a container from the hello-world image.
+* The container executes the application inside it, which prints "Hello from Docker!" to the terminal.
+* Since this is a simple test container, it terminates after printing this message.
