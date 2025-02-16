@@ -157,5 +157,21 @@ Enter the following filter in the Wireshark filter bar:
 ```
 ip.addr == 98.85.153.80 || ip.addr == 44.208.254.194 || ip.addr == 3.94.224.37
 ```
+### List local images 
+```
+docker image ls 
+permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Head "http://%2Fvar%2Frun%2Fdocker.sock/_ping": dial unix /var/run/docker.sock: connect: permission denied
 
+```
+Permission denied. You need to run it as sudo.  
+```
+sudo docker image ls 
+REPOSITORY    TAG       IMAGE ID       CREATED       SIZE
+hello-world   latest    74cc54e27dc4   3 weeks ago   10.1kB
+```
+### To fetch details about the local docker image
+```
+sudo docker inspect hello-world 
+```
+[Docker Commands](https://github.com/vivekbhadra/Indra/blob/main/docker_commands_log.txt  )
 
