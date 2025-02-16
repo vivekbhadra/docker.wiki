@@ -204,3 +204,30 @@ a593d5d59772   hello-world   "/hello"   16 minutes ago      Exited (0) 16 minute
 f740a4ced619   hello-world   "/hello"   About an hour ago   Exited (0) About an hour ago             kind_wescoff
 f98fa02fb409   hello-world   "/hello"   About an hour ago   Exited (0) About an hour ago             sharp_torvalds
 ```
+As you can see there are multiple containers which are using hello-world. All of those seems to have exited.    
+We need to remove all the stopped containers before we can remove the docker image.  
+
+#### Remove all stopped containers
+```
+sudo docker rm $(sudo docker ps -aq) 
+b795e2af86b2
+f91eceb7a630
+c88c1791bfe8
+ded1f7e3e5d0
+d201077c2cd9
+615a5256c90c
+a7480c4bc32e
+6ed4ad34b641
+0186f2ef34bd
+a593d5d59772
+7b6fb0a613da
+5417ec4e8b8d
+f740a4ced619
+f98fa02fb409
+vivekb@vivekb-ThinkBook-16-G6-IRL:~$ sudo docker ps -a | grep hello
+vivekb@vivekb-ThinkBook-16-G6-IRL:~$ 
+```
+#### Remove the docker image 
+```
+sudo docker rmi hello-world
+```
