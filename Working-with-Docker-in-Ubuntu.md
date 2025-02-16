@@ -128,7 +128,7 @@ This message shows that your installation appears to be working correctly.
 * The container executes the application inside it, which prints "Hello from Docker!" to the terminal.
 * Since this is a simple test container, it terminates after printing this message.
 
-### Capturing docker exchange in Wireshark 
+# Capturing docker exchange in Wireshark 
 $ sudo wireshark   
 and try applying the filter: 
 host registry-1.docker.io    
