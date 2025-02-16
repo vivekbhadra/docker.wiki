@@ -127,3 +127,30 @@ This message shows that your installation appears to be working correctly.
 * Docker creates a container from the hello-world image.
 * The container executes the application inside it, which prints "Hello from Docker!" to the terminal.
 * Since this is a simple test container, it terminates after printing this message.
+
+### Capturing docker exchange in Wireshark 
+$ sudo wireshark   
+and try applying the filter: 
+host registry-1.docker.io    
+![image](https://github.com/user-attachments/assets/1a0fa44a-b9d7-485a-99ff-aea353cc34ae)  
+Find out the IP of the Docker host:  
+```
+nslookup registry-1.docker.io
+Server:		127.0.0.53
+Address:	127.0.0.53#53
+
+Non-authoritative answer:
+Name:	registry-1.docker.io
+Address: 98.85.153.80
+Name:	registry-1.docker.io
+Address: 44.208.254.194
+Name:	registry-1.docker.io
+Address: 3.94.224.37
+Name:	registry-1.docker.io
+Address: 2600:1f18:2148:bc02:22:27bd:19a8:870c
+Name:	registry-1.docker.io
+Address: 2600:1f18:2148:bc00:5cac:48a0:7f88:7266
+Name:	registry-1.docker.io
+Address: 2600:1f18:2148:bc01:f43d:e203:cafd:8307
+```
+
