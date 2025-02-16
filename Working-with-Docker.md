@@ -45,7 +45,14 @@ TriggeredBy: ● docker.socket
         CPU: 360ms
      CGroup: /system.slice/docker.service
              └─2800647 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+```
+* **Main PID**: 2800647 (dockerd) - The process ID of Docker Daemon (dockerd).
+* **Tasks**: 18 - Number of active tasks (threads) handled by Docker.
+* **Memory**: 23.5M - Docker daemon currently consuming 23.5MB of RAM.
+* **CPU**: 360ms - Total CPU time used by Docker daemon.
+* /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock - The command used to start Docker daemon.
 
+```
 Feb 16 19:33:00 vivekb-ThinkBook-16-G6-IRL systemd[1]: Starting Docker Application Container Engine...
 Feb 16 19:33:00 vivekb-ThinkBook-16-G6-IRL dockerd[2800647]: time="2025-02-16T19:33:00.955295482Z" level=info msg="Starting up"
 Feb 16 19:33:00 vivekb-ThinkBook-16-G6-IRL dockerd[2800647]: time="2025-02-16T19:33:00.955665287Z" level=info msg="OTEL tracing is not configured, using no-op tracer provider"
