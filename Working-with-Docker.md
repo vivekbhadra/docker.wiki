@@ -153,4 +153,9 @@ Address: 2600:1f18:2148:bc00:5cac:48a0:7f88:7266
 Name:	registry-1.docker.io
 Address: 2600:1f18:2148:bc01:f43d:e203:cafd:8307
 ```
+Enter the following filter in the Wireshark filter bar:  
+```
+ip.addr == 98.85.153.80 || ip.addr == 44.208.254.194 || ip.addr == 3.94.224.37
+```
+
 
