@@ -30,12 +30,12 @@ vivekb@vivekb-ThinkBook-16-G6-IRL:~$ sudo systemctl status docker
      Active: active (running) since Sun 2025-02-16 19:33:01 GMT; 15s ago
 TriggeredBy: ● docker.socket
 ```
-* docker.service is the Docker daemon, which manages container lifecycle operations.
-* Loaded: loaded confirms that Docker's systemd service file is properly loaded.
-* Enabled: vendor preset: enabled means Docker is set to start automatically at boot.
-* Active: active (running) indicates Docker is currently running.
-* Since Sun 2025-02-16 19:33:01 GMT; 15s ago shows the service was started 15 seconds ago.
-* TriggeredBy: docker.socket means Docker uses a systemd socket for activation.
+* **docker.service** is the Docker daemon, which manages container lifecycle operations.
+* **Loaded**: loaded confirms that Docker's systemd service file is properly loaded.
+* **Enabled**: vendor preset: enabled means Docker is set to start automatically at boot.
+* **Active**: active (running) indicates Docker is currently running.
+* **Since Sun 2025-02-16 19:33:01 GMT; 15s ago** shows the service was started 15 seconds ago.
+* **TriggeredBy**: docker.socket means Docker uses a systemd socket for activation.
 
 ```
        Docs: https://docs.docker.com
