@@ -68,7 +68,7 @@ lines 1-22/22 (END)
 ### Step 7: Quit the docker 
 Press q.  
 
-# Step 8: Run a Test Container
+# Run a Test Container
 
 sudo docker run hello-world   
 ```
