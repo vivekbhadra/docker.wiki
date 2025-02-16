@@ -175,3 +175,32 @@ sudo docker inspect hello-world
 ```
 [Docker Commands](https://github.com/vivekbhadra/Indra/blob/main/docker_commands_log.txt  )
 
+#### Remove the local docker image 
+```
+docker rmi hello-world
+```
+#### Error in removing the docker image 
+```
+sudo docker rmi hello-world 
+Error response from daemon: conflict: unable to remove repository reference "hello-world" (must force) - container a7480c4bc32e is using its referenced image 74cc54e27dc4
+```
+A container seems to be using the docker image. Hence, cannot remove it.  
+#### Check running containers 
+```
+sudo docker ps -a
+CONTAINER ID   IMAGE         COMMAND    CREATED             STATUS                         PORTS     NAMES
+b795e2af86b2   hello-world   "/hello"   6 minutes ago       Exited (0) 6 minutes ago                 nifty_kapitsa
+f91eceb7a630   hello-world   "/hello"   11 minutes ago      Exited (0) 11 minutes ago                clever_dhawan
+c88c1791bfe8   hello-world   "/hello"   12 minutes ago      Exited (0) 12 minutes ago                priceless_fermat
+ded1f7e3e5d0   hello-world   "/hello"   12 minutes ago      Exited (0) 12 minutes ago                pedantic_williamson
+d201077c2cd9   hello-world   "/hello"   12 minutes ago      Exited (0) 12 minutes ago                vibrant_moore
+615a5256c90c   hello-world   "/hello"   13 minutes ago      Exited (0) 13 minutes ago                heuristic_wilbur
+a7480c4bc32e   hello-world   "/hello"   15 minutes ago      Exited (0) 15 minutes ago                musing_satoshi
+6ed4ad34b641   hello-world   "/hello"   15 minutes ago      Exited (0) 15 minutes ago                nice_buck
+0186f2ef34bd   hello-world   "/hello"   15 minutes ago      Exited (0) 15 minutes ago                musing_colden
+a593d5d59772   hello-world   "/hello"   16 minutes ago      Exited (0) 16 minutes ago                xenodochial_roentgen
+7b6fb0a613da   hello-world   "/hello"   17 minutes ago      Exited (0) 17 minutes ago                beautiful_taussig
+5417ec4e8b8d   hello-world   "/hello"   17 minutes ago      Exited (0) 17 minutes ago                bold_moore
+f740a4ced619   hello-world   "/hello"   About an hour ago   Exited (0) About an hour ago             kind_wescoff
+f98fa02fb409   hello-world   "/hello"   About an hour ago   Exited (0) About an hour ago             sharp_torvalds
+```
