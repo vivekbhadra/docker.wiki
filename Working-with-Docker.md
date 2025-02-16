@@ -65,8 +65,9 @@ Feb 16 19:33:01 vivekb-ThinkBook-16-G6-IRL dockerd[2800647]: time="2025-02-16T19
 Feb 16 19:33:01 vivekb-ThinkBook-16-G6-IRL systemd[1]: Started Docker Application Container Engine.
 lines 1-22/22 (END)
 ```
+### Step 7: Quit the docker 
+Press q.  
 
-
-### Step 7: Run a Test Container
+### Step 8: Run a Test Container
 
 sudo docker run hello-world   
