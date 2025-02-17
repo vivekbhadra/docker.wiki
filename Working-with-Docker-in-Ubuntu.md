@@ -289,3 +289,43 @@ sudo docker image rm myappimage
 Untagged: myappimage:latest
 Deleted: sha256:74ac74c5b50d0eb079a6d76302a817eda6bd9d0a2adcdb7ec8dcc89f5bb44259
 ```
+Now create a docker image called vivek:  
+```
+sudo docker build -t vivek .
+```
+List all the local docker images:  
+```
+sudo docker image ls 
+REPOSITORY    TAG       IMAGE ID       CREATED          SIZE
+vivek         latest    74ac74c5b50d   31 minutes ago   471MB
+hello-world   latest    74cc54e27dc4   3 weeks ago      10.1kB
+```
+Run the newly created image:  
+```
+sudo docker run -it vivek
+```
+# Run hello world in C++ inside your docker 
+### Run the docker 
+```
+sudo docker run -it vivek 
+root@9f93f52ecca4:/app# 
+```
+### Write the Hello World program in the docker 
+```
+root@9f93f52ecca4:/app# vim myfile.c
+#include <iostream>
+int main()
+{
+	std::cout << "Hello World\n";
+	return 0;
+}
+```
+### Compile the Hello World program inside the docker 
+```
+root@9f93f52ecca4:/app# g++ myfile.c -o myfile 
+```
+### Run the Hello World inside the docker 
+```
+root@9f93f52ecca4:/app# ./myfile 
+Hello World
+```
