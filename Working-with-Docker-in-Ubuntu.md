@@ -274,3 +274,12 @@ CONTAINER ID   IMAGE         COMMAND       CREATED         STATUS               
 c5c1702dbb1a   myappimage    "/bin/bash"   7 minutes ago   Exited (0) 6 minutes ago             gifted_clarke
 0a683db1431b   hello-world   "/hello"      9 hours ago     Exited (0) 9 hours ago               lucid_leavitt
 ```
+From the status file it is evident all the containers have Exited.  
+Remove all the stopped containers.  
+```
+sudo docker rm c5c1702dbb1a
+c5c1702dbb1a
+
+sudo docker rm 0a683db1431b
+0a683db1431b
+```
