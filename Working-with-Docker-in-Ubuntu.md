@@ -238,3 +238,8 @@ Untagged: hello-world@sha256:e0b569a5163a5e6be84e210a2587e7d447e08f87a0e90798363
 Deleted: sha256:74cc54e27dc41bb10dc4b2226072d469509f2f22f1a3ce74f4a59661a1d44602
 Deleted: sha256:63a41026379f4391a306242eb0b9f26dc3550d863b7fdbb97d899f6eb89efe72
 ```
+# Build & Run Customised Image
+### Create a docker file
+* **Dockerfile**: The Dockerfile is a text file that includes a set of instructions to define the environment, dependencies, and execution behavior of a Docker container.
+* It does not have a file extension; it is simply named Dockerfile (with a capital "D" and no extension).
+* This file is typically placed in the directory from which the docker build command is executed.
