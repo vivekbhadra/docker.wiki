@@ -414,5 +414,22 @@ my_file.txt
 root@c6c675de3ba7:/app# cat /data/my_file.txt 
 Hello World!
 ```
+### Where does the volume live in the host?
+```
+vivekb@vivekb-ThinkBook-16-G6-IRL:~$ sudo ls -la /var/lib/docker/volumes
+total 40
+drwx-----x  4 root root   4096 Feb 17 08:26 .
+drwx--x--- 12 root root   4096 Feb 16 19:33 ..
+brw-------  1 root root 259, 2 Feb 16 19:33 backingFsBlockDev
+drwx-----x  3 root root   4096 Feb 17 08:26 **bhadra**
+-rw-------  1 root root  32768 Feb 17 08:26 metadata.db
+drwx-----x  3 root root   4096 Feb 17 08:04 **my_volume**
+
+vivekb@vivekb-ThinkBook-16-G6-IRL:~$ sudo ls -la /var/lib/docker/volumes/my_volume/_data/
+total 12
+drwxr-xr-x 2 root root 4096 Feb 17 08:17 .
+drwx-----x 3 root root 4096 Feb 17 08:04 ..
+-rw-r--r-- 1 root root   13 Feb 17 08:17 **my_file.txt**
+```
 
 
