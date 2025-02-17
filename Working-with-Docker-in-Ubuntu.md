@@ -243,3 +243,35 @@ Deleted: sha256:63a41026379f4391a306242eb0b9f26dc3550d863b7fdbb97d899f6eb89efe72
 * **Dockerfile**: The _Dockerfile_ is a text file that includes a set of instructions to define the environment, dependencies, and execution behavior of a Docker container.
 * It does not have a file extension; it is simply named Dockerfile (with a capital "D" and no extension).
 * This file is typically placed in the directory from which the docker build command is executed.
+### Build the docker image 
+$ sudo docker build -t myappimage .
+```
+[sudo] password for vivekb: 
+[+] Building 32.7s (9/9) FINISHED                                                                                                                                                            docker:default
+ => [internal] load build definition from Dockerfile                                                                                                                                                   0.0s
+ => => transferring dockerfile: 162B                                                                                                                                                                   0.0s
+ => [internal] load metadata for docker.io/library/ubuntu:latest                                                                                                                                       2.8s
+ => [internal] load .dockerignore                                                                                                                                                                      0.0s
+ => => transferring context: 2B                                                                                                                                                                        0.0s
+ => [1/5] FROM docker.io/library/ubuntu:latest@sha256:72297848456d5d37d1262630108ab308d3e9ec7ed1c3286a32fe09856619a782                                                                                 4.8s
+ => => resolve docker.io/library/ubuntu:latest@sha256:72297848456d5d37d1262630108ab308d3e9ec7ed1c3286a32fe09856619a782                                                                                 0.0s
+ => => sha256:5a7813e071bfadf18aaa6ca8318be4824a9b6297b3240f2cc84c1db6f4113040 29.75MB / 29.75MB                                                                                                       4.3s
+ => => sha256:72297848456d5d37d1262630108ab308d3e9ec7ed1c3286a32fe09856619a782 6.69kB / 6.69kB                                                                                                         0.0s
+ => => sha256:3afff29dffbc200d202546dc6c4f614edc3b109691e7ab4aa23d02b42ba86790 424B / 424B                                                                                                             0.0s
+ => => sha256:a04dc4851cbcbb42b54d1f52a41f5f9eca6a5fd03748c3f6eb2cbeb238ca99bd 2.30kB / 2.30kB                                                                                                         0.0s
+ => => extracting sha256:5a7813e071bfadf18aaa6ca8318be4824a9b6297b3240f2cc84c1db6f4113040                                                                                                              0.5s
+ => [2/5] RUN mkdir /app                                                                                                                                                                               0.2s
+ => [3/5] RUN apt update                                                                                                                                                                               4.2s
+ => [4/5] RUN apt install vim g++ -y                                                                                                                                                                  19.5s
+ => [5/5] WORKDIR /app                                                                                                                                                                                 0.0s 
+ => exporting to image                                                                                                                                                                                 1.0s 
+ => => exporting layers                                                                                                                                                                                0.9s 
+ => => writing image sha256:74ac74c5b50d0eb079a6d76302a817eda6bd9d0a2adcdb7ec8dcc89f5bb44259                                                                                                           0.0s 
+ => => naming to docker.io/library/myappimage                                             
+```
+### Run the image 
+```
+sudo docker run -it myappimage 
+root@c5c1702dbb1a:/app# 
+```
+
