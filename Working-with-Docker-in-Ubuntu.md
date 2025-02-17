@@ -404,5 +404,15 @@ vivekb@vivekb-ThinkBook-16-G6-IRL:~$ sudo docker volume inspect my_volume
     }
 ]
 ```
+```
+sudo docker run -it -v my_volume:/data --name new_container vivek 
+root@c6c675de3ba7:/app# 
+root@c6c675de3ba7:/app# 
+root@c6c675de3ba7:/app# 
+root@c6c675de3ba7:/app# ls /data/
+my_file.txt
+root@c6c675de3ba7:/app# cat /data/my_file.txt 
+Hello World!
+```
 
 
