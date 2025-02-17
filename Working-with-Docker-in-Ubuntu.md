@@ -369,4 +369,40 @@ bf4c515b5de3
 vivekb@vivekb-ThinkBook-16-G6-IRL:~$ sudo docker run -it -v bhadra:/bhadra --name new_container vivek
 root@cdcc5612b7a8:/app# 
 ```
+Can't see the file inside /bhadra in the container anymore.  
+### Step 4: Verify if the volume exists on the host
+```
+vivekb@vivekb-ThinkBook-16-G6-IRL:~$ sudo docker volume ls 
+DRIVER    VOLUME NAME
+local     bhadra
+local     my_volume
+```
+### Step 5: Check Where Docker Stores the Volume on the Host
+```
+vivekb@vivekb-ThinkBook-16-G6-IRL:~$ sudo docker volume inspect bhadra
+[
+    {
+        "CreatedAt": "2025-02-17T08:26:51Z",
+        "Driver": "local",
+        "Labels": null,
+        "Mountpoint": "/var/lib/docker/volumes/bhadra/_data",
+        "Name": "bhadra",
+        "Options": null,
+        "Scope": "local"
+    }
+]
+vivekb@vivekb-ThinkBook-16-G6-IRL:~$ sudo docker volume inspect my_volume 
+[
+    {
+        "CreatedAt": "2025-02-17T08:04:50Z",
+        "Driver": "local",
+        "Labels": null,
+        "Mountpoint": "/var/lib/docker/volumes/my_volume/_data",
+        "Name": "my_volume",
+        "Options": null,
+        "Scope": "local"
+    }
+]
+```
+
 
