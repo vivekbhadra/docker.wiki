@@ -283,3 +283,9 @@ c5c1702dbb1a
 sudo docker rm 0a683db1431b
 0a683db1431b
 ```
+Now remove the docker image:  
+```
+sudo docker image rm myappimage 
+Untagged: myappimage:latest
+Deleted: sha256:74ac74c5b50d0eb079a6d76302a817eda6bd9d0a2adcdb7ec8dcc89f5bb44259
+```
