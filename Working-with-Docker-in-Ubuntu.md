@@ -339,6 +339,7 @@ vivekb@vivekb-ThinkBook-16-G6-IRL:~$ sudo docker volume create my_volume
 my_volume
 ```
 ### Run a new container with the volume
+Run a container and attach the volume to /data inside the container. The /data directory inside the container is where the volume's contents will be accessible:   
 ```
 docker run -it -v my_volume:/data --name my_container vivek
 ```
