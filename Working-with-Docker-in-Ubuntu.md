@@ -351,3 +351,22 @@ total 8
 drwxr-xr-x 2 root root 4096 Feb 17 08:04 .
 drwxr-xr-x 1 root root 4096 Feb 17 08:14 ..
 ```
+## Prove that docker volume is persistent 
+### Step 1: Exit the Running Container
+```
+root@bf4c515b5de3:/app# exit
+exit
+vivekb@vivekb-ThinkBook-16-G6-IRL:~$ 
+```
+### Step 2: Stop and Remove the Container
+```
+vivekb@vivekb-ThinkBook-16-G6-IRL:~$ sudo docker stop bf4c515b5de3
+bf4c515b5de3
+
+```
+### Step 3: Start a New Container with the Same Volume
+```
+vivekb@vivekb-ThinkBook-16-G6-IRL:~$ sudo docker run -it -v bhadra:/bhadra --name new_container vivek
+root@cdcc5612b7a8:/app# 
+```
+
