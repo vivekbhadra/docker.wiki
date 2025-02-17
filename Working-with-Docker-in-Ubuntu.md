@@ -329,3 +329,16 @@ root@9f93f52ecca4:/app# g++ myfile.c -o myfile
 root@9f93f52ecca4:/app# ./myfile 
 Hello World
 ```
+# Docker Volume 
+
+### Create a volume 
+Run docker volume create my_volume on your host machine, not inside the container.  
+```
+vivekb@vivekb-ThinkBook-16-G6-IRL:~$ sudo docker volume create my_volume 
+[sudo] password for vivekb: 
+my_volume
+```
+### Run a new container with the volume
+```
+docker run -it -v my_volume:/data --name my_container vivek
+```
