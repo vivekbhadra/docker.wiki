@@ -343,3 +343,11 @@ Run a container and attach the volume to /data inside the container. The /data d
 ```
 docker run -it -v my_volume:/data --name my_container vivek
 ```
+This will attach the new volume my_volume to the mount point /data inside the container. However, please note that the mount point doesn't have to be /data it can be any name you assign to it. Like, I changed the point point to /bhadra and ran the container and I can see there is a location /bhadra inside the docker:  
+```
+sudo docker run -it -v my_volume:/bhadra --name my_container vivek
+root@bf4c515b5de3:/app# ls -la /bhadra/
+total 8
+drwxr-xr-x 2 root root 4096 Feb 17 08:04 .
+drwxr-xr-x 1 root root 4096 Feb 17 08:14 ..
+```
